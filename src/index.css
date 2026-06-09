@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@theme {
+  --color-primary-50: #e0f9ff;
+  --color-primary-100: #b3f0ff;
+  --color-primary-200: #80e6ff;
+  --color-primary-300: #4ddbff;
+  --color-primary-400: #26d0ff;
+  --color-primary-500: #00B6F0;
+  --color-primary-600: #0092c7;
+  --color-primary-700: #006e9e;
+  --color-primary-800: #004b75;
+  --color-primary-900: #00274d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+}
